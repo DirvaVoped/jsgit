@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Autók</title>
+  <style>
+    tr {
+      opacity: 0;
+      transition: opacity 0.5s ease-in;
+    }
+    tr.visible {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Autók listája</h1>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Márka</th>
+        <th>Évjárat</th>
+        <th>Rendszám</th>
+      </tr>
+    </thead>
+    <tbody id="car-table-body"></tbody>
+  </table>
+  <script src="script.js"></script>
+</body>
+</html>
